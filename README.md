@@ -1,1 +1,1 @@
-# react-native-introduction
+# react-native-app
